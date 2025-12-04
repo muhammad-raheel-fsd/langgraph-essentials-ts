@@ -34,7 +34,7 @@ function nodeA(state: State): Command {
 
   if (select === "B") nextNode = "b";
   else if (select === "C") nextNode = "c";
-  else if (select === "q") nextNode = "b";
+  else if (select === "q") nextNode = END;
   else nextNode = END;
 
   return new Command({
